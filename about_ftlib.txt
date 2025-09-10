@@ -1,0 +1,27 @@
+<ftlib>
+	<ftlib_allocate>
+	<ftlib_string>
+	<ftlib_math>
+
+<ftlib_allocate>
+
+	ft_intcpy
+	ft_strcpy
+	ft_int_calloc
+	ft_add_int_calloc
+	ft_char_calloc
+	ft_add_cahr_calloc
+
+<ftlib_string>
+
+	ft_strlen
+	ft_putchar	
+	ft_putstr
+	ft_atoi
+	ft_putnum
+	ft_strcpy
+
+<ftlib_math>
+
+	ft_min
+	ft_power
